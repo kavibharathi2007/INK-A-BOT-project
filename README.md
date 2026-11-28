@@ -17,10 +17,6 @@
 
 ![INK-A-BOT](./PRO-INFRA.png)
 
-
----------------AUTONOMOUS NAVIGATION-----------------------
-![INK-A-BOT](./bot.gif.mp4)
-
 ``
 
 ## 1. Overview
