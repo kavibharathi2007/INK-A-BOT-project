@@ -17,8 +17,6 @@
 
 ![INK-A-BOT](./PRO-INFRA.png)
 
-``
-
 ## 1. Overview
 
 **INK-A-BOT** is an intelligent mobile robot designed to monitor and collect airborne particulate pollutants, particularly carbon-rich soot, from pollution-prone environments.
