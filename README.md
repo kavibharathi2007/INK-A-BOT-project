@@ -9,7 +9,7 @@
 
 
 <p align="center">
-  <a href=https://www.instagram.com/reel/DfB2N8IPw9a/">
+  <a href="https://roverkit.vercel.app/#drive">
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 ![INK-A-BOT](./PRO-INFRA.png)
 
 RoverGit view for our project,check it now and Njoy the moves!!!
-![INK-A-BOT](./https://roverkit.vercel.app/#drive)
+https://roverkit.vercel.app/#drive
 
 ## 1. Overview
 
