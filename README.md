@@ -1,5 +1,5 @@
 # INK-A-BOT   
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![License: MIT](https://img.shields.io/badge/Obstabcle-Avoiding-red.svg)](https://opensource.org/licenses/MIT) [![License: MIT](https://img.shields.io/badge/Auto-movable-blue.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![License: MIT](https://img.shields.io/badge/Obstabcle-Avoiding-red.svg)](https://opensource.org/licenses/MIT) [![License: MIT](https://img.shields.io/badge/Auto-movable-blue.svg)](https://opensource.org/licenses/MIT)[![Tests: 1463](https://img.shields.io/badge/tests-1463%20passed-brightgreen.svg)](https://github.com/kavibharathi2007/RuViewCy-Secure)
 
 ### Turning Air Pollution into a Valuable Resource 
 
